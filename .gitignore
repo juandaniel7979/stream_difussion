@@ -30,6 +30,10 @@ frames/
 temp_frames/
 output_frames/
 
+old/*
+./old/*
+
+
 # =========================
 # MODELOS Y PESOS
 # =========================
@@ -319,7 +323,7 @@ processing/
 work/
 scratch/
 cache/
-
+old/
 # =========================
 # ARCHIVOS DE SALIDA
 # =========================
